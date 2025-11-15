@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    background: linear-gradient(180deg, #38d39f, #3bb273);
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand h2 {
+    font-size: 24px;
+}
+
+.menu-icon {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.profile {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.profile img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+.profile p {
+    margin-top: 10px;
+}
+
+.menu {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.menu a:hover {
+    opacity: 0.8;
+}
+
+.footer {
+    text-align: center;
+    margin-top: auto;
+}
+
+.settings-icon {
+    font-size: 40px;
+}
+
+/* MAIN */
+.main {
+    background: #f4f6f8;
+    padding: 30px;
+    overflow-y: auto;
+}
+
+.welcome h2 {
+    font-size: 22px;
+}
+
+.cards {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: linear-gradient(135deg, #3cd3a7, #4cb8c4);
+    padding: 20px;
+    border-radius: 15px;
+    width: 220px;
+    color: white;
+    text-align: center;
+}
+
+.card .icon {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.count {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .dashboard {
+        grid-template-columns: 200px 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+    
+    .sidebar {
+        position: fixed;
+        height: 100%;
+        width: 200px;
+        z-index: 10;
+    }
+    
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
